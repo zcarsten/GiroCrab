@@ -2847,6 +2847,7 @@ impl Vault {
                     | ConnectorKind::Bhw
                     | ConnectorKind::HanseaticBank
                     | ConnectorKind::Ffb
+                    | ConnectorKind::VolkswagenBank
             )
         });
         if !supports_statements {
